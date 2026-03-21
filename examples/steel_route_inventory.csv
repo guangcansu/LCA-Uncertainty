@@ -1,0 +1,4 @@
+component,amount_mean,amount_unit,amount_pedigree,ef_mean,ef_unit,ef_pedigree,result_unit,source
+electricity,0.55,kWh/kg,2,0.72,kg CO2-eq/kWh,3,kg CO2-eq/kg,synthetic steel slab demo
+natural_gas,2.8,MJ/kg,3,0.056,kg CO2-eq/MJ,2,kg CO2-eq/kg,synthetic steel slab demo
+lime,0.03,kg/kg,4,0.95,kg CO2-eq/kg,4,kg CO2-eq/kg,synthetic steel slab demo
