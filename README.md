@@ -1,62 +1,35 @@
-# LCA-Uncertainty-Workbench
+<p align="center">
+  <img src="assets/logo.svg" alt="LCA-Uncertainty-Workbench logo" width="124">
+</p>
 
-`LCA-Uncertainty-Workbench` is a lightweight, research-oriented toolkit for uncertainty propagation and sensitivity analysis in life cycle assessment (LCA).
+# 📈 LCA-Uncertainty-Workbench — Stress-Test LCA Results
 
-It is designed for the stage where practitioners already have an inventory model, but still need to answer:
+[![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://python.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Status](https://img.shields.io/badge/status-research%20prototype-orange.svg)](paper/whitepaper.md)
 
-- Which parameters dominate result uncertainty?
-- How should pedigree scores be converted into parameter distributions?
-- How unstable is the final result under plausible input variation?
-- Where should data collection effort be focused first?
+> **Because a single-point LCA result is often hiding a much wider story.**
 
-## Paper
+Many LCA studies still report one deterministic number even when the inputs are proxies, sparse measurements, or low-confidence assumptions.
 
-- Whitepaper: [paper/whitepaper.md](paper/whitepaper.md)
-- Bibliography: [paper/references.bib](paper/references.bib)
-- Citation metadata: [CITATION.cff](CITATION.cff)
+**LCA-Uncertainty-Workbench** turns that uncertainty into something visible: parameter distributions, Monte Carlo propagation, percentile summaries, and ranked sensitivity drivers that tell you where the result is fragile.
 
-## Motivation
+---
 
-Recent reviews show that uncertainty remains one of the main barriers to reliable and decision-relevant LCA. In practice, many studies still report single-point results, even when the underlying data are sparse, estimated, or low-representativeness proxies. This repository turns uncertainty handling into an explicit and reproducible workflow.
+## ✨ Key Features
 
-## Features
+| Feature | What it does |
+|---------|--------------|
+| Pedigree mapping | Converts pedigree scores into geometric standard deviations |
+| Lognormal sampling | Samples uncertain positive-valued inventory terms |
+| Monte Carlo propagation | Simulates full result distributions from uncertain components |
+| Percentile summaries | Reports p05, p50, p95, mean, standard deviation, and CV |
+| Sensitivity ranking | Shows which components dominate output uncertainty |
+| JSON outputs | Saves machine-readable result reports for later reuse |
 
-- pedigree-to-distribution mapping
-- lognormal sampling for positive LCI parameters
-- Monte Carlo uncertainty propagation
-- percentile-based result summaries
-- simple rank-based sensitivity analysis
-- machine-readable JSON output
-- zero third-party runtime dependencies
+---
 
-## Repository layout
-
-```text
-LCA-Uncertainty-Workbench/
-├── CITATION.cff
-├── docs/
-│   └── research_brief.md
-├── examples/
-│   └── steel_route_inventory.csv
-├── paper/
-│   ├── references.bib
-│   └── whitepaper.md
-├── src/lca_uncertainty_workbench/
-│   ├── __init__.py
-│   ├── __main__.py
-│   ├── cli.py
-│   ├── models.py
-│   ├── pedigree.py
-│   ├── pipeline.py
-│   └── sensitivity.py
-├── tests/
-│   └── test_pipeline.py
-├── LICENSE
-├── pyproject.toml
-└── README.md
-```
-
-## Quick start
+## 🚀 Quick Start
 
 ```bash
 cd /Users/alex/Documents/Codex/LCA-Uncertainty-Workbench
@@ -75,30 +48,79 @@ lca-uncertainty simulate \
   --output examples/steel_route_results.json
 ```
 
-## Example output
+---
 
-The simulator produces:
+## 🔬 Why It Matters
 
-- mean, standard deviation, coefficient of variation
-- p5 / p50 / p95 summary statistics
-- ranked component sensitivity scores
-- component-level uncertainty metadata
+This project is for the moment when you need to ask:
 
-## Why this repo matters
+- Which inputs dominate uncertainty?
+- Is my conclusion robust or just convenient?
+- Which dataset should I improve first?
+- How wide is the plausible result range?
 
-This repository complements:
+Instead of saying "the footprint is 0.58", this repository helps you say:
 
-- `LCA-Harmonizer`, which standardizes evidence
-- `dynlca`, which addresses time-varying calculations
-- downstream Brightway/openLCA studies, which often still need transparent uncertainty scaffolding
+**"the footprint centers around 0.58, spans this range, and is mostly driven by electricity uncertainty."**
 
-## Verification
+---
+
+## 📊 Example Output
+
+The example CLI produces:
+
+- mean result
+- standard deviation
+- coefficient of variation
+- p05 / p50 / p95
+- ranked sensitivity drivers
+
+Example file:
+
+- [examples/steel_route_results.json](examples/steel_route_results.json)
+
+---
+
+## 📄 Paper
+
+- Whitepaper: [paper/whitepaper.md](paper/whitepaper.md)
+- Bibliography: [paper/references.bib](paper/references.bib)
+- Citation metadata: [CITATION.cff](CITATION.cff)
+
+The paper frames this repository around current LCA uncertainty bottlenecks, including work by Tan et al. (2025), Martinez et al. (2024), Edelen and Ingwersen (2018), and pedigree-based uncertainty traditions in LCA.
+
+---
+
+## 🗺️ Roadmap
+
+- [x] Pedigree-to-GSD mapping
+- [x] Monte Carlo propagation
+- [x] Percentile summaries
+- [x] Rank-based sensitivity screening
+- [ ] Correlated sampling
+- [ ] Scenario ensembles
+- [ ] Sobol / Morris global sensitivity
+- [ ] Direct adapter from `LCA-Harmonizer`
+
+---
+
+## 🔗 Best With
+
+- `LCA-Harmonizer` for cleaner and more traceable evidence
+- `dynlca` for future dynamic uncertainty propagation
+- Brightway/openLCA workflows that need a transparent uncertainty layer
+
+---
+
+## ✅ Verification
 
 ```bash
 cd /Users/alex/Documents/Codex/LCA-Uncertainty-Workbench
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 
-## License
+---
+
+## 📄 License
 
 MIT
