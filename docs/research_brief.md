@@ -11,7 +11,7 @@ Uncertainty handling in LCA is often underdeveloped in day-to-day practice. Many
 
 ## Why this repository
 
-`LCA-Uncertainty-Workbench` aims to make uncertainty handling:
+`LCA-Uncertainty` aims to make uncertainty handling:
 
 - explicit
 - reproducible

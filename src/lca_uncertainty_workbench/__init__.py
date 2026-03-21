@@ -1,4 +1,4 @@
-"""Public interface for LCA-Uncertainty-Workbench."""
+"""Public interface for LCA-Uncertainty."""
 
 from .pipeline import simulate_inventory
 

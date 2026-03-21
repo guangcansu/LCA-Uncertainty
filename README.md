@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="LCA-Uncertainty-Workbench logo" width="124">
+  <img src="assets/logo.svg" alt="LCA-Uncertainty logo" width="124">
 </p>
 
-# 📈 LCA-Uncertainty-Workbench — Stress-Test LCA Results
+# 📈 LCA-Uncertainty — Stress-Test LCA Results
 
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -12,7 +12,7 @@
 
 Many LCA studies still report one deterministic number even when the inputs are proxies, sparse measurements, or low-confidence assumptions.
 
-**LCA-Uncertainty-Workbench** turns that uncertainty into something visible: parameter distributions, Monte Carlo propagation, percentile summaries, and ranked sensitivity drivers that tell you where the result is fragile.
+**LCA-Uncertainty** turns that uncertainty into something visible: parameter distributions, Monte Carlo propagation, percentile summaries, and ranked sensitivity drivers that tell you where the result is fragile.
 
 ---
 
@@ -32,7 +32,7 @@ Many LCA studies still report one deterministic number even when the inputs are 
 ## 🚀 Quick Start
 
 ```bash
-cd /Users/alex/Documents/Codex/LCA-Uncertainty-Workbench
+cd /Users/alex/Documents/Codex/LCA-Uncertainty
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -e .
@@ -115,7 +115,7 @@ The paper frames this repository around current LCA uncertainty bottlenecks, inc
 ## ✅ Verification
 
 ```bash
-cd /Users/alex/Documents/Codex/LCA-Uncertainty-Workbench
+cd /Users/alex/Documents/Codex/LCA-Uncertainty
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 

@@ -1,12 +1,12 @@
-# LCA-Uncertainty-Workbench Whitepaper
+# LCA-Uncertainty Whitepaper
 
 ## Title
 
-**LCA-Uncertainty-Workbench: A Lightweight Open-Source Toolkit for Uncertainty Propagation and Sensitivity Analysis in Life Cycle Assessment**
+**LCA-Uncertainty: A Lightweight Open-Source Toolkit for Uncertainty Propagation and Sensitivity Analysis in Life Cycle Assessment**
 
 ## Abstract
 
-Life cycle assessment (LCA) is widely used to support environmental decision-making, yet many studies continue to present deterministic results despite uncertain foreground data, incomplete background inventories, and proxy assumptions. `LCA-Uncertainty-Workbench` is an open-source toolkit that makes uncertainty handling more explicit and reproducible. The repository provides pedigree-based parameterization, lognormal sampling, Monte Carlo propagation, and rank-based sensitivity analysis using a dependency-light implementation suitable for rapid adaptation. The project is designed as a bridge between harmonized LCI evidence and downstream modeling or reporting workflows.
+Life cycle assessment (LCA) is widely used to support environmental decision-making, yet many studies continue to present deterministic results despite uncertain foreground data, incomplete background inventories, and proxy assumptions. `LCA-Uncertainty` is an open-source toolkit that makes uncertainty handling more explicit and reproducible. The repository provides pedigree-based parameterization, lognormal sampling, Monte Carlo propagation, and rank-based sensitivity analysis using a dependency-light implementation suitable for rapid adaptation. The project is designed as a bridge between harmonized LCI evidence and downstream modeling or reporting workflows.
 
 ## Motivation
 
@@ -20,7 +20,7 @@ This repository addresses those gaps by offering a transparent starting point fo
 
 ## Project introduction
 
-`LCA-Uncertainty-Workbench` includes:
+`LCA-Uncertainty` includes:
 
 - an input schema for uncertain inventory components
 - pedigree-to-geometric-standard-deviation mapping

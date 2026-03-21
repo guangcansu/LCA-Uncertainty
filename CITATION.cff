@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-title: "LCA-Uncertainty-Workbench"
+title: "LCA-Uncertainty"
 message: "Please cite the software and whitepaper if this repository supports your research."
 type: software
 authors:
   - family-names: "Su"
     given-names: "Guangcan"
-repository-code: "https://github.com/guangcansu/LCA-Uncertainty-Workbench"
+repository-code: "https://github.com/guangcansu/LCA-Uncertainty"
 license: "MIT"
 version: "0.1.0"
 date-released: "2026-03-21"
