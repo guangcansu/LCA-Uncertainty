@@ -7,12 +7,30 @@
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/status-research%20prototype-orange.svg)](paper/whitepaper.md)
+[![Series](https://img.shields.io/badge/series-open%20LCA%20systems-0f766e.svg)](https://github.com/guangcansu)
 
 > **Because a single-point LCA result is often hiding a much wider story.**
 
 Many LCA studies still report one deterministic number even when the inputs are proxies, sparse measurements, or low-confidence assumptions.
 
-**LCA-Uncertainty** turns that uncertainty into something visible: parameter distributions, Monte Carlo propagation, percentile summaries, and ranked sensitivity drivers that tell you where the result is fragile.
+**LCA-Uncertainty** is the confidence layer in the **Open LCA Systems Series**. It turns hidden variability into something visible: parameter distributions, Monte Carlo propagation, percentile summaries, and ranked sensitivity drivers that tell you where the result is fragile.
+
+---
+
+## 🧬 Open LCA Systems Series
+
+This repository is one part of a four-project research stack:
+
+| Repository | Role in the stack |
+|------------|-------------------|
+| [LCA-Harmonizer](https://github.com/guangcansu/LCA-Harmonizer) | Normalize and audit extracted evidence |
+| [LCA-Uncertainty](https://github.com/guangcansu/LCA-Uncertainty) | Quantify confidence, variability, and dominant uncertainty drivers |
+| [GIS-LCA](https://github.com/guangcansu/GIS-LCA) | Add geography-aware factor selection and fallback logic |
+| [LCA-Benchmark](https://github.com/guangcansu/LCA-Benchmark) | Evaluate AI-assisted LCA extraction and recommendation workflows |
+
+Series view:
+
+`extract -> harmonize -> quantify confidence -> regionalize -> evaluate AI support`
 
 ---
 
@@ -46,6 +64,12 @@ lca-uncertainty simulate \
   --iterations 2000 \
   --seed 42 \
   --output examples/steel_route_results.json
+```
+
+Release helper:
+
+```bash
+sh scripts/publish_github.sh
 ```
 
 ---
@@ -91,6 +115,14 @@ The paper frames this repository around current LCA uncertainty bottlenecks, inc
 
 ---
 
+## 🔗 Interfaces in the Series
+
+- Upstream: `LCA-Harmonizer` provides cleaner, more comparable evidence
+- Downstream: uncertainty reports can inform review, prioritization, and scenario work
+- Related: `GIS-LCA` adds spatial specificity and `LCA-Benchmark` helps evaluate AI tools that generate candidate inputs
+
+---
+
 ## 🗺️ Roadmap
 
 - [x] Pedigree-to-GSD mapping
@@ -101,14 +133,6 @@ The paper frames this repository around current LCA uncertainty bottlenecks, inc
 - [ ] Scenario ensembles
 - [ ] Sobol / Morris global sensitivity
 - [ ] Direct adapter from `LCA-Harmonizer`
-
----
-
-## 🔗 Best With
-
-- `LCA-Harmonizer` for cleaner and more traceable evidence
-- `dynlca` for future dynamic uncertainty propagation
-- Brightway/openLCA workflows that need a transparent uncertainty layer
 
 ---
 
